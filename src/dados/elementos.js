@@ -1,0 +1,192 @@
+const _u = {
+  neutral: "Neutro",
+  water: "Agua",
+  earth: "Tierra",
+  fire: "Fuego",
+  wind: "Viento",
+  poison: "Veneno",
+  holy: "Sagrado",
+  shadow: "Sombra",
+  ghost: "Fantasma",
+  undead: "No muerto",
+};
+const t8 = { small: "Pequeño", medium: "Mediano", large: "Grande" };
+const monsterTraits = (a, e, t) => ({ race: a, element: e, size: t });
+const jr = {
+  poring: monsterTraits("plant", "water", "medium"),
+  lunatic: monsterTraits("brute", "neutral", "small"),
+  fabre: monsterTraits("insect", "earth", "small"),
+  pupa: monsterTraits("insect", "earth", "small"),
+  drops: monsterTraits("plant", "fire", "medium"),
+  picky: monsterTraits("brute", "fire", "small"),
+  peco_egg: monsterTraits("formless", "neutral", "small"),
+  condor: monsterTraits("brute", "wind", "medium"),
+  savage_babe: monsterTraits("brute", "earth", "small"),
+  hornet: monsterTraits("insect", "wind", "small"),
+  thief_bug_egg: monsterTraits("insect", "shadow", "small"),
+  baby_desert_wolf: monsterTraits("brute", "fire", "small"),
+  rocker: monsterTraits("insect", "earth", "medium"),
+  familiar: monsterTraits("brute", "shadow", "small"),
+  thief_bug: monsterTraits("insect", "neutral", "small"),
+  thief_bug_female: monsterTraits("insect", "shadow", "medium"),
+  roda_frog: monsterTraits("fish", "water", "medium"),
+  creamy: monsterTraits("insect", "wind", "small"),
+  mandragora: monsterTraits("plant", "earth", "medium"),
+  toad: monsterTraits("fish", "water", "medium"),
+  dragon_fly: monsterTraits("insect", "wind", "small"),
+  tarou: monsterTraits("brute", "shadow", "small"),
+  tarou_bite: monsterTraits("brute", "shadow", "small"),
+  tarou_plague: monsterTraits("brute", "shadow", "small"),
+  tarou_burrow: monsterTraits("brute", "shadow", "small"),
+  drainliar: monsterTraits("brute", "shadow", "small"),
+  cramp: monsterTraits("brute", "poison", "small"),
+  plankton: monsterTraits("plant", "water", "small"),
+  eclipse: monsterTraits("brute", "neutral", "medium"),
+  vocal: monsterTraits("insect", "earth", "medium"),
+  mastering: monsterTraits("plant", "water", "medium"),
+  golden_thief_bug: monsterTraits("insect", "fire", "large"),
+  chonchon: monsterTraits("insect", "wind", "small"),
+  goblin: monsterTraits("demihuman", "wind", "medium"),
+  kobold: monsterTraits("demihuman", "wind", "medium"),
+  orc_skeleton: monsterTraits("undead", "undead", "medium"),
+  ghostring: monsterTraits("demon", "ghost", "medium"),
+  orc_hero: monsterTraits("demihuman", "earth", "large"),
+  osiris: monsterTraits("undead", "undead", "medium"),
+  baphomet: monsterTraits("demon", "shadow", "large"),
+  kukre: monsterTraits("fish", "water", "small"),
+  marina: monsterTraits("plant", "water", "small"),
+  hydra: monsterTraits("plant", "water", "small"),
+  whisper: monsterTraits("demon", "ghost", "small"),
+  penomena: monsterTraits("fish", "poison", "medium"),
+  sword_fish: monsterTraits("fish", "water", "large"),
+  pirate_skel: monsterTraits("undead", "undead", "medium"),
+  drake: monsterTraits("undead", "undead", "medium"),
+  vadon: monsterTraits("fish", "water", "small"),
+  cornutus: monsterTraits("fish", "water", "small"),
+  marse: monsterTraits("fish", "water", "small"),
+  phen: monsterTraits("fish", "water", "medium"),
+  obeaune: monsterTraits("fish", "water", "medium"),
+  marine_sphere: monsterTraits("plant", "water", "small"),
+  merman: monsterTraits("demihuman", "water", "medium"),
+  kraken_leg: monsterTraits("fish", "water", "large"),
+  deviace: monsterTraits("fish", "water", "medium"),
+  strouf: monsterTraits("fish", "water", "large"),
+  king_dramoh: monsterTraits("fish", "water", "large"),
+  kraken: monsterTraits("fish", "water", "large"),
+  spore: monsterTraits("plant", "water", "medium"),
+  willow: monsterTraits("plant", "earth", "medium"),
+  poporing: monsterTraits("plant", "poison", "medium"),
+  snake: monsterTraits("brute", "earth", "medium"),
+  worm_tail: monsterTraits("plant", "earth", "medium"),
+  poison_spore: monsterTraits("plant", "poison", "medium"),
+  smokie: monsterTraits("brute", "earth", "small"),
+  wolf: monsterTraits("brute", "earth", "medium"),
+  elder_willow: monsterTraits("plant", "fire", "medium"),
+  dragon_tail: monsterTraits("insect", "wind", "medium"),
+  bigfoot: monsterTraits("brute", "earth", "large"),
+  greatest_general: monsterTraits("formless", "fire", "medium"),
+  dokebi: monsterTraits("demon", "shadow", "small"),
+  nine_tail: monsterTraits("brute", "fire", "medium"),
+  angeling: monsterTraits("angel", "holy", "medium"),
+  deviling: monsterTraits("demon", "shadow", "medium"),
+  vagabond_wolf: monsterTraits("brute", "earth", "medium"),
+  eddga: monsterTraits("brute", "fire", "large"),
+  zombie: monsterTraits("undead", "undead", "medium"),
+  skeleton: monsterTraits("undead", "undead", "medium"),
+  skel_archer: monsterTraits("undead", "undead", "medium"),
+  skel_soldier: monsterTraits("undead", "undead", "medium"),
+  munak: monsterTraits("undead", "undead", "medium"),
+  bon_gun: monsterTraits("undead", "undead", "medium"),
+  sohee: monsterTraits("demon", "water", "medium"),
+  horong: monsterTraits("formless", "fire", "small"),
+  skeleton_general: monsterTraits("undead", "undead", "medium"),
+  cat_o_nine_tail: monsterTraits("demon", "fire", "small"),
+  hyegun: monsterTraits("undead", "undead", "medium"),
+  moonlight: monsterTraits("demon", "fire", "medium"),
+  leaf_cat: monsterTraits("brute", "earth", "small"),
+  the_paper: monsterTraits("formless", "neutral", "medium"),
+  kapha: monsterTraits("fish", "water", "medium"),
+  chung_e: monsterTraits("demihuman", "neutral", "medium"),
+  stone_shooter: monsterTraits("plant", "fire", "medium"),
+  iron_fist: monsterTraits("insect", "neutral", "medium"),
+  dancing_dragon: monsterTraits("dragon", "wind", "medium"),
+  live_peach_tree: monsterTraits("plant", "earth", "medium"),
+  wanderer: monsterTraits("demon", "wind", "medium"),
+  wooden_golem: monsterTraits("plant", "neutral", "large"),
+  rice_cake_boy: monsterTraits("formless", "neutral", "small"),
+  spring_rabbit: monsterTraits("brute", "earth", "medium"),
+  bacsojin: monsterTraits("demihuman", "water", "large"),
+  dark_snake_lord: monsterTraits("brute", "ghost", "large"),
+  orc_warrior: monsterTraits("demihuman", "earth", "medium"),
+  orc_lady: monsterTraits("demihuman", "earth", "medium"),
+  high_orc: monsterTraits("demihuman", "fire", "large"),
+  coco: monsterTraits("brute", "earth", "small"),
+  petite: monsterTraits("dragon", "earth", "medium"),
+  petite_sky: monsterTraits("dragon", "wind", "medium"),
+  flora: monsterTraits("plant", "earth", "large"),
+  argos: monsterTraits("insect", "poison", "large"),
+  argiope: monsterTraits("insect", "poison", "large"),
+  kobold_2: monsterTraits("demihuman", "poison", "medium"),
+  kobold_3: monsterTraits("demihuman", "fire", "medium"),
+  kobold_archer: monsterTraits("demihuman", "fire", "small"),
+  gef_dragon_fly: monsterTraits("insect", "wind", "small"),
+  gef_argiope: monsterTraits("insect", "poison", "large"),
+  argiope_egg: monsterTraits("insect", "poison", "small"),
+  argiope_spawn: monsterTraits("insect", "poison", "large"),
+  kobold_axe: monsterTraits("demihuman", "wind", "medium"),
+  kobold_hammer: monsterTraits("demihuman", "poison", "medium"),
+  kobold_mace: monsterTraits("demihuman", "fire", "medium"),
+  kobold_leader: monsterTraits("demihuman", "wind", "medium"),
+  kobold_banner: monsterTraits("formless", "neutral", "medium"),
+  kobold_runner: monsterTraits("demihuman", "wind", "medium"),
+  t3_totem: monsterTraits("formless", "earth", "medium"),
+  t3_caster: monsterTraits("demihuman", "shadow", "medium"),
+  goblin_1: monsterTraits("demihuman", "wind", "medium"),
+  goblin_2: monsterTraits("demihuman", "fire", "medium"),
+  goblin_3: monsterTraits("demihuman", "poison", "medium"),
+  goblin_4: monsterTraits("demihuman", "earth", "medium"),
+  goblin_5: monsterTraits("demihuman", "water", "medium"),
+  goblin_archer: monsterTraits("demihuman", "poison", "small"),
+  goblin_steamrider: monsterTraits("demihuman", "wind", "medium"),
+  goblin_steam: monsterTraits("demihuman", "wind", "medium"),
+  goblin_leader: monsterTraits("demihuman", "wind", "medium"),
+  goblin_king: monsterTraits("demihuman", "wind", "medium"),
+  goblin_king_t: monsterTraits("demihuman", "wind", "medium"),
+};
+var vE;
+for (const key of Object.keys(jr)) {
+  if (!key.endsWith("_t")) {
+    jr[(vE = `${key}_t`)] ?? (jr[vE] = jr[key]);
+  }
+}
+const a8 = 1.5;
+const s8 = 0.75;
+const vv = {
+  water: ["fire"],
+  fire: ["earth"],
+  earth: ["wind"],
+  wind: ["water"],
+  holy: ["shadow", "undead"],
+  ghost: ["ghost"],
+};
+const yA = ["water", "fire", "earth", "wind", "holy"];
+const bA = {};
+var wE;
+for (const key of Object.keys(_u)) {
+  const e = (bA[key] = {});
+  for (const key2 of Object.keys(_u))
+    e[key2] = (wE = vv[key]) != null && wE.includes(key2) ? a8 : key === key2 && yA.includes(key) ? s8 : 1;
+}
+function wS(a, e) {
+  var s;
+  const t = jr[e];
+  return t ? (((s = bA[a]) == null ? undefined : s[t.element]) ?? 1) : 1;
+}
+function n8(a) {
+  return Object.keys(vv).filter((key) => vv[key].includes(a));
+}
+function o8(a) {
+  return yA.includes(a) ? a : null;
+}
+
+export { _u, jr, n8, o8, t8, wS };

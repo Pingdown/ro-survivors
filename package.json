@@ -1,0 +1,15 @@
+{
+  "name": "ro-survivors-codigo-fonte",
+  "private": true,
+  "version": "1.0.0",
+  "description": "RO Survivors (c) Reven4nt (R3v): codigo reconstruido para uso local, com autorizacao do autor. Sem fins comerciais.",
+  "type": "module",
+  "scripts": {
+    "jogar": "node ferramentas/servir.mjs",
+    "build": "node ferramentas/build.mjs",
+    "jogar-build": "node ferramentas/servir.mjs dist 8131"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

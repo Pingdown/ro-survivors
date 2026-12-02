@@ -1,0 +1,21 @@
+// Abre o projeto no Chrome e mostra erros de console, de pagina e requisicoes que falharam.
+import { createRequire } from 'module';
+const require = createRequire('/home/claude/.npm-global/lib/node_modules/');
+const { chromium } = require('playwright');
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const [root, espera = '15000', pagina = '/'] = process.argv.slice(2);
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav' };
+const falhas = [];
+const srv = http.createServer((q, r) => { let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html'; const f = path.join(root, p); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { falhas.push('404 ' + p); r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(8099);
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--enable-unsafe-swiftshader', '--use-angle=swiftshader'] });
+const page = await (await b.newContext({ viewport: { width: 1400, height: 800 }, locale: 'pt-BR' })).newPage();
+const msgs = [];
+page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') msgs.push(m.type() + ': ' + m.text().slice(0, 400)); });
+page.on('pageerror', e => msgs.push('PAGEERROR: ' + (e.stack || e.message).slice(0, 600)));
+await page.goto('http://localhost:8099' + pagina);
+await page.waitForTimeout(+espera);
+console.log('TEXTO:', (await page.evaluate(() => document.body.innerText)).replace(/\s+/g, ' ').slice(0, 300));
+console.log(msgs.slice(0, 15).join('\n'));
+console.log('404:', falhas.slice(0, 10));
+await page.screenshot({ path: '/home/claude/fonte/shots/depurar.png' });
+await b.close(); srv.close();

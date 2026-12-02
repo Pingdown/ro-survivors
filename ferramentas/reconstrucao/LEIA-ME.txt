@@ -1,0 +1,4 @@
+Registro de como este codigo foi reconstruido a partir do jogo compilado (nao precisa disto para jogar ou editar).
+montar.sh roda tudo em ordem: nomes-auto -> montar-config -> gerar -> nomes-locais -> desminificar -> montar-raiz.
+glossario.json = nomes dados a mao; glossario-auto.json = nomes automaticos; nomes-modulos.json = nome de cada arquivo;
+nomes.json = nome compilado -> nome novo. Os caminhos das bibliotecas (acorn, eslint-scope, prettier) sao os do ambiente onde rodou.
