@@ -6,16 +6,10 @@ Este projeto é o código do jogo remontado a partir da versão compilada (a que
 separados por sistema, com nomes de verdade onde foi possível. É a mesma versão do **RO Survivors (Admin)** offline:
 modo dev do autor ligado, painel Admin, servidor local embutido (Joalheiro, Torre sem Fim, Presets e Festival
 funcionando sem internet).
+##
 
-## Autorização do autor
+O site encerrou em 2 de dezembro de 2026.
 
-O site encerrou em 2 de dezembro de 2026. Antes disso, o R3v autorizou pelo Discord:
-
-- Reconstruir o jogo para uso local: *"Since the usage will be entirely local, there won't be any issues with Gravity,
-  and I, R3v, authorize you to do so."*
-- Compartilhar com amigos no Discord, *"provided that it doesn't result in any monetary charges for them."*
-
-Ou seja: **uso local, e compartilhamento só de graça.** Não venda, não cobre acesso e não publique como serviço online.
 
 ## Jogar a partir do código (Windows)
 
