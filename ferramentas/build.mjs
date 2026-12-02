@@ -20,7 +20,7 @@ const arquivos = ['index.html', 'talents.html', 'credits.html', 'legal.html', 'a
 const pastas = ['admin', 'estilos', 'assets', 'fonts', 'splash', 'app-icons'];
 for (const f of arquivos) fs.copyFileSync(path.join(raiz, f), path.join(dist, f));
 for (const d of pastas) {
-  if (!fs.existsSync(path.join(raiz, d))) { console.warn(`aviso: falta a pasta ${d} (veja o LEIA-ME)`); continue; }
+  if (!fs.existsSync(path.join(raiz, d))) { console.warn(`aviso: falta a pasta ${d} (veja o README)`); continue; }
   fs.cpSync(path.join(raiz, d), path.join(dist, d), { recursive: true, dereference: true });
 }
 const trocar = (f, de, para) => { const a = path.join(dist, f); fs.writeFileSync(a, fs.readFileSync(a, 'utf8').replaceAll(de, para)); };
