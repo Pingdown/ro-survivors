@@ -23,7 +23,7 @@ const UK = () => {
   return ((a = AUTH.current) == null ? undefined : a.call(AUTH)) ?? null;
 };
 const p3 = "ro-splash-tab";
-const KK = { x: "https://x.com/Reven4nt", discord: "https://discord.gg/74hhp8MhXe" };
+const KK = { discord: "https://discord.gg/74hhp8MhXe" };
 const eE = [
   { id: "goblin", weight: 5, speed: 50 },
   { id: "goblin_2", weight: 5, speed: 45 },
