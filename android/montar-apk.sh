@@ -4,9 +4,11 @@
 # A chave tem que ser sempre a mesma: com outra chave o celular nao atualiza o app (teria que desinstalar e perderia o save).
 set -euo pipefail
 JOGO=$(realpath "$1"); FERR=$(realpath "$2"); CHAVE=$(realpath "$3"); SAIDA=$(realpath -m "$4")
+AQUI=$(dirname "$(realpath "$0")")
 T=$(mktemp -d)
 cp "$FERR/casca.apk" "$T/app.apk"
 mkdir -p "$T/assets/www" && cp -r "$JOGO/." "$T/assets/www/"
+python3 "$AQUI/compat.py" "$T/assets/www" # ajustes para celular antigo, so na copia do APK
 cd "$T"
 # imagens, musica e fontes ja sao comprimidas: vao guardadas sem compressao (o app le direto e a musica pode pular trechos)
 MIDIA=('*.png' '*.jpg' '*.jpeg' '*.webp' '*.gif' '*.mp3' '*.ogg' '*.m4a' '*.woff2' '*.woff')

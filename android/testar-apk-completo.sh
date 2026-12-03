@@ -15,7 +15,8 @@ adb shell getprop ro.build.version.release > $OUT/instalacao.txt
 adb shell df /data >> $OUT/instalacao.txt
 adb install -r $T/completo.apk >> $OUT/instalacao.txt 2>&1; echo "codigo=$?" >> $OUT/instalacao.txt
 adb shell am start -W -n br.lagnarok.rosurvivors/.MainActivity >> $OUT/instalacao.txt 2>&1
-sleep 10
+sleep 20
+adb exec-out screencap -p > $OUT/tela.png
 adb shell dumpsys activity activities | grep -i "ResumedActivity" >> $OUT/instalacao.txt
 adb logcat -d | grep -iE "PackageManager|PackageInstaller|INSTALL_FAILED|AndroidRuntime" | tail -60 > $OUT/logcat.txt
 grep -q "^Success" $OUT/instalacao.txt

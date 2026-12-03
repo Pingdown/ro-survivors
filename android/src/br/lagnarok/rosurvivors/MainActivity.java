@@ -112,9 +112,19 @@ public class MainActivity extends Activity {
     class Cliente extends WebViewClient {
         @Override
         public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest pedido) {
-            if (HOST.equals(pedido.getUrl().getHost())) return false;
+            return abrirFora(pedido.getUrl());
+        }
+
+        @Override
+        @SuppressWarnings("deprecation")
+        public boolean shouldOverrideUrlLoading(WebView v, String url) { // Android 5 e 6 so chamam esta versao
+            return abrirFora(Uri.parse(url));
+        }
+
+        boolean abrirFora(Uri url) {
+            if (HOST.equals(url.getHost())) return false;
             try {
-                startActivity(new Intent(Intent.ACTION_VIEW, pedido.getUrl())); // Discord, wiki etc. abrem no navegador
+                startActivity(new Intent(Intent.ACTION_VIEW, url)); // Discord, wiki etc. abrem no navegador
             } catch (Exception e) {
                 // sem navegador: ignora o link
             }
