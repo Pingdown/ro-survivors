@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['android/**', '.github/workflows/apk.yml']
+    paths: ['android/**', '!android/teste/**', '!android/testar-apk-completo.sh', '.github/workflows/apk.yml']
 permissions:
   contents: write
 jobs:
