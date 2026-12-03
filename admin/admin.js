@@ -2,6 +2,145 @@
 // As mudancas ficam pendentes e entram ANTES do jogo carregar (na recarga), entao o jogo nunca as sobrescreve.
 (function () {
   'use strict';
+
+  // Idioma do painel: portugues quando o jogo esta em portugues, ingles em qualquer outro idioma.
+  // O texto original fica em portugues no codigo; T() e traduzir() trocam pelo ingles na hora de mostrar.
+  var EN = {
+    "Comum": "Common",
+    "Incomum": "Uncommon",
+    "Raro": "Rare",
+    "Épico": "Epic",
+    "Lendário": "Legendary",
+    "Reroll de carta": "Card reroll",
+    "Arma": "Weapon",
+    "Escudo": "Shield",
+    "Armadura": "Armor",
+    "Capa": "Garment",
+    "Sapatos": "Shoes",
+    "Chapéu (topo)": "Headgear (top)",
+    "Chapéu (meio)": "Headgear (mid)",
+    "Chapéu (baixo)": "Headgear (low)",
+    "Acessório": "Accessory",
+    "Equipamento": "Equipment",
+    "Carta": "Card",
+    "Cosmético": "Cosmetic",
+    "Pet (ovo)": "Pet (egg)",
+    "Acessório de pet": "Pet accessory",
+    "Só referência": "Reference only",
+    "Todos": "All",
+    "Equipamentos": "Equipment",
+    "Armas": "Weapons",
+    "Escudos": "Shields",
+    "Armaduras": "Armors",
+    "Capas": "Garments",
+    "Chapéus": "Headgear",
+    "Acessórios": "Accessories",
+    "Cartas": "Cards",
+    "Cosméticos": "Cosmetics",
+    "Acessórios de pet": "Pet accessories",
+    "Materiais": "Materials",
+    "Outros (só referência)": "Others (reference only)",
+    "número inválido": "invalid number",
+    "mudança(s) pendente(s): clique em Aplicar": "pending change(s): click Apply",
+    "Nenhuma mudança pendente": "No pending changes",
+    "(pendente)": "(pending)",
+    "Modo admin": "Admin mode",
+    "Modo Admin": "Admin mode",
+    "cópia offline": "offline copy",
+    "Fechar": "Close",
+    "Itens": "Items",
+    "Conta": "Account",
+    "Personagem": "Character",
+    "personagem": "character",
+    "Truques": "Extras",
+    "Buscar item por nome ou ID…": "Search item by name or ID…",
+    "Escolha um item na lista.": "Pick an item from the list.",
+    "Pontos Kafra": "Kafra points",
+    "Pó": "Dust",
+    "Definir": "Set",
+    "Materiais de refino": "Refine materials",
+    "Perks das conquistas": "Achievement perks",
+    "Zerar status": "Reset stats",
+    "Zerar status devolve todos os pontos para você redistribuir na ficha. Trocar de classe e Job Lv máximo: botões \"dev\" na aba de talentos da ficha.": "Reset stats gives back every point so you can spend them again on the character sheet. Class change and max Job Lv: the \"dev\" buttons on the sheet's talents tab.",
+    "Fases": "Stages",
+    "Liberar todas as fases (ignora gearscore, MVP e Job Lv mínimo)": "Unlock all stages (ignores gear score, MVP and minimum Job Lv)",
+    "Exportar save": "Export save",
+    "Importar save": "Import save",
+    "Exportar baixa um arquivo .json com toda a sua conta (guarde como backup ou leve para outro aparelho).": "Export downloads a .json file with your whole account (keep it as a backup or move it to another device).",
+    "Importar aceita esse arquivo, o progresso.json do PC ou o arquivo da conta do servidor, e substitui a conta inteira (dá para desfazer).": "Import takes that file, the PC progresso.json or the server account file, and replaces the whole account (can be undone).",
+    "Ferramentas de dev do próprio jogo (já ligadas)": "The game's own dev tools (already on)",
+    "Na ficha do personagem, aba de talentos: botões ": "On the character sheet, talents tab: the ",
+    " para trocar de classe e Job Lv máximo.": " buttons change class and set max Job Lv.",
+    "Nos cosméticos: ": "In cosmetics: ",
+    ". Criar personagem libera todas as classes. Resetar especialização sai de graça.": " (give all). Character creation unlocks every class. Resetting specialization is free.",
+    "Desfazer última": "Undo last",
+    "Volta a conta para antes da última aplicação": "Restores the account to before the last apply",
+    "Limpar pendentes": "Clear pending",
+    "Aplicar e recarregar": "Apply and reload",
+    "Esse arquivo não tem personagens": "This file has no characters",
+    "Substituir a conta atual por este save (": "Replace the current account with this save (",
+    " personagens)? Dá para desfazer depois.": " characters)? You can undo it later.",
+    "Não consegui importar: ": "Could not import: ",
+    "Fases liberadas (abra as Expedições de novo)": "Stages unlocked (reopen Expeditions)",
+    "Fases com as regras normais": "Stages back to normal rules",
+    "Não consegui ler a lista de itens": "Could not read the item list",
+    "Save exportado: ": "Save exported: ",
+    "Qualidade": "Quality",
+    "Refino +": "Refine +",
+    "Nível": "Level",
+    "Quantidade": "Quantity",
+    "Atributos pensados para": "Stats rolled for",
+    "Criar": "Create",
+    "Liberar só o visual": "Unlock look only",
+    "Você tem: ": "You have: ",
+    "Adicionar": "Add",
+    "Visual já liberado": "Look already unlocked",
+    "Visual ainda não liberado": "Look not unlocked yet",
+    "Liberar visual": "Unlock look",
+    "Você já tem este pet (intimidade ": "You already have this pet (intimacy ",
+    "Você ainda não tem este pet": "You don't have this pet yet",
+    "Intimidade máxima": "Max intimacy",
+    "Adotar": "Adopt",
+    "Já equipado em ": "Already equipped on ",
+    "Equipar em ": "Equip on ",
+    "(adota o pet também)": "(adopts the pet too)",
+    "Este item só aparece dentro das partidas (poções e afins) ou é só decorativo: não fica no inventário da conta.": "This item only exists inside runs (potions and the like) or is decorative: it does not go to the account inventory.",
+    "Editor de atributos indisponível nesta versão.": "Stat editor unavailable in this version.",
+    "Atributos (sorteados pelo gerador do jogo; mude à vontade):": "Stats (rolled by the game's generator; change them freely):",
+    "ataque básico": "basic attack",
+    "+ atributo": "+ stat",
+    "Sortear de novo": "Reroll",
+    "Gerador de itens do jogo não carregou: recarregue a página": "The game's item generator did not load: reload the page",
+    "Visual de ": "Look ",
+    " liberado": " unlocked",
+    " com intimidade máxima": " with max intimacy",
+    " equipado em ": " equipped on ",
+    "Carregando a lista de itens… abra de novo em um instante": "Loading the item list… open it again in a moment",
+    "Kafra e Pó definidos": "Kafra and Dust set",
+    "Status de ": "Stats of ",
+    " zerados": " reset",
+    "Perks definidos": "Perks set",
+    "Pendentes descartados": "Pending changes discarded",
+    "Não há nada para desfazer": "Nothing to undo"
+  };
+  var RE_EN = new RegExp(Object.keys(EN).sort(function (a, b) { return b.length - a.length; }).map(function (k) {
+    var e = k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return (/^[\p{L}\p{N}]/u.test(k) ? '(?<![\\p{L}\\p{N}])' : '') + e + (/[\p{L}\p{N}]$/u.test(k) ? '(?![\\p{L}\\p{N}])' : '');
+  }).join('|'), 'gu');
+  function ingles() { return !/^pt/i.test(document.documentElement.lang || navigator.language || ''); }
+  function T(s) { return ingles() && typeof s === 'string' ? s.replace(RE_EN, function (k) { return EN[k]; }) : s; }
+  function traduzir(no) {
+    if (!no || !ingles()) return;
+    if (no.nodeType === 3) { var t = T(no.nodeValue); if (t !== no.nodeValue) no.nodeValue = t; return; }
+    if (no.nodeType !== 1) return;
+    ['placeholder', 'title'].forEach(function (a) { var v = no.getAttribute(a); if (v) { var t = T(v); if (t !== v) no.setAttribute(a, t); } });
+    for (var c = no.firstChild; c; c = c.nextSibling) traduzir(c);
+  }
+  function observar(raiz) {
+    new MutationObserver(function (ms) {
+      ms.forEach(function (m) { if (m.type === 'characterData') traduzir(m.target); else m.addedNodes.forEach(traduzir); });
+    }).observe(raiz, { childList: true, subtree: true, characterData: true });
+  }
   var KEY = 'ro-admin.pendente', UNDO = 'ro-admin.desfazer', FASES = 'ro-admin.fases', P = 'ro-survivors.';
   var KEYS = ['account.v1', 'characters.v1', 'achievements.v1', 'cosmetics.v1', 'pets.v1'];
 
@@ -188,6 +327,7 @@
       '<button class="b" data-a="limpar">Limpar pendentes</button><button id="adm-apply" class="b p" data-a="aplicar">Aplicar e recarregar</button></footer></div></div>');
     document.body.appendChild(btn);
     document.body.appendChild(box);
+    traduzir(btn); traduzir(box); observar(box);
     // o jogo escuta teclado e cliques na janela inteira: nada do painel deve chegar nele
     ['keydown', 'keyup', 'keypress', 'pointerdown', 'pointermove', 'pointerup', 'mousedown', 'wheel', 'touchstart', 'touchmove', 'touchend'].forEach(function (ev) { box.addEventListener(ev, function (e) { e.stopPropagation(); }); });
     btn.onclick = abrir;
@@ -211,7 +351,7 @@
         var d = normalizarSave(JSON.parse(t));
         if (!d['ro-survivors.characters.v1']) throw new Error('Esse arquivo não tem personagens');
         var n = JSON.parse(d['ro-survivors.characters.v1']).length;
-        if (!confirm('Substituir a conta atual por este save (' + n + ' personagens)? Dá para desfazer depois.')) return;
+        if (!confirm(T('Substituir a conta atual por este save (' + n + ' personagens)? Dá para desfazer depois.'))) return;
         localStorage.setItem(KEY, JSON.stringify([{ t: 'replace', data: d }]));
         location.reload();
       }).catch(function (e) { msg('Não consegui importar: ' + e.message, true); });
@@ -278,7 +418,7 @@
       if (SLOT[f]) return x.cat === 'equip' && x.sub === f;
       return x.cat === f;
     });
-    $('adm-qtd-itens').textContent = vis.length + ' de ' + itens.length;
+    $('adm-qtd-itens').textContent = vis.length + (ingles() ? ' of ' : ' de ') + itens.length;
     $('adm-grid').innerHTML = vis.map(function (p) {
       var x = p[0];
       return '<button class="tile' + (sel === p[1] ? ' on' : '') + '" data-i="' + p[1] + '"><img loading="lazy" src="assets/' + esc(x.icon) + '" alt="">' +
@@ -423,6 +563,7 @@
 
   function abrir() {
     $('adm').classList.remove('hide');
+    traduzir($('adm-btn')); traduzir($('adm')); // o jogo define o idioma depois que o painel e montado
     if (!manifest) return msg('Carregando a lista de itens… abra de novo em um instante', true);
     if (!itens.length || (!itens.some(function (x) { return x.cat === 'equip'; }) && R().Ae)) { itens = catalogo(); desenhar(); } // o jogo pode terminar de carregar depois do painel
     preencher();
