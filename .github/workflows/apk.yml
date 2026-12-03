@@ -1,0 +1,38 @@
+# Compila a casca do app Android e testa num emulador. O APK final (com os arquivos do jogo) e montado
+# fora daqui com android/montar-apk.sh, porque a pasta assets nao fica no repositorio.
+name: apk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['android/**', '.github/workflows/apk.yml']
+permissions:
+  contents: write
+jobs:
+  casca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar a casca
+        run: bash android/compilar-casca.sh
+      - name: Ligar o KVM (emulador)
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Testar no emulador
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: bash android/testar-no-emulador.sh
+      - name: Publicar no branch apk-build
+        if: always()
+        run: |
+          cd saida
+          git init -q && git checkout -q -b apk-build && git add -A
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "casca do apk (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" apk-build

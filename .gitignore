@@ -2,3 +2,6 @@
 assets/
 dist/
 node_modules/
+saida/
+android/obj/
+obj-teste/

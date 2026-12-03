@@ -23,6 +23,16 @@ Para trazer os seus, use **Exportar save** no painel Admin do jogo de sempre e *
 
 Sem Windows: `node ferramentas/servir.mjs` na pasta do projeto faz o mesmo.
 
+## App para Android (APK)
+
+A pasta `android/` tem um app pequeno que abre o jogo num WebView, com todos os arquivos dentro do APK:
+instala e joga, sem servidor e sem internet. O save fica guardado no próprio app.
+
+- O GitHub Actions compila a casca do app e testa num emulador a cada mudança em `android/`
+  (o resultado vai para o branch `apk-build`).
+- O APK final, com a pasta `assets`, é montado com `android/montar-apk.sh` (precisa de Java e `zip`).
+- Assine sempre com a mesma chave: com outra, o celular não atualiza o app e o save se perde.
+
 ## Gerar a versão compilada (opcional)
 
 O código roda direto no navegador, sem compilar. Para gerar uma versão empacotada e minificada como a original:
