@@ -4051,8 +4051,8 @@ const oN = {
   "Daño del Acolyte: INT camino de Priest, STR camino de Monk.":
     "服事的傷害：往神官走用 INT，往武僧走用 STR。",
   "Actualizando… {p}%": "更新中… {p}%",
-  "RO Survivors es un fan game no oficial y gratuito, sin anuncios ni compras. No está afiliado, patrocinado ni respaldado por Gravity Co., Ltd. ni por Lee Myoung-Jin (studio DTDS). Ragnarok Online y sus personajes, gráficos y músicas son propiedad de sus respectivos dueños. © Gravity Co., Ltd. & Lee Myoung-Jin (studio DTDS).":
-    "RO Survivors 是非官方的免費同人遊戲，無廣告也無內購。與 Gravity Co., Ltd. 或李命進（studio DTDS）無任何關聯，亦未受其贊助或認可。仙境傳說及其角色、圖像與音樂屬於各自的權利人。© Gravity Co., Ltd. & Lee Myoung-Jin (studio DTDS).",
+  "RO Survivors es un fan game no oficial y gratuito, sin anuncios ni compras.":
+    "RO Survivors 是非官方的免費同人遊戲，無廣告也無內購。",
   Denunciar: "檢舉",
   "Insultos o acoso": "辱罵或騷擾",
   "Venta por dinero real (RMT)": "現金交易（RMT）",
