@@ -1,4 +1,4 @@
-# imagens e sons do Ragnarok (da Gravity): cada um copia da propria copia do jogo com o copiar-assets.bat
+# imagens e sons do jogo: cada um copia da propria copia do jogo com o copiar-assets.bat
 assets/
 dist/
 node_modules/
