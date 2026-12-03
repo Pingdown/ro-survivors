@@ -1,0 +1,14 @@
+7.0
+Filesystem      1K-blocks   Used Available Use% Mounted on
+/dev/block/dm-0   6094400 153588   5924428   3% /data
+Performing Streamed Install
+Success
+codigo=0
+Starting: Intent { cmp=br.lagnarok.rosurvivors/.MainActivity }
+Status: ok
+Activity: br.lagnarok.rosurvivors/.MainActivity
+ThisTime: 931
+TotalTime: 931
+WaitTime: 1023
+Complete
+    mResumedActivity: ActivityRecord{ce9f7a5 u0 br.lagnarok.rosurvivors/.MainActivity t5}
