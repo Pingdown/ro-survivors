@@ -1,7 +1,5 @@
 # RO Survivors: código-fonte reconstruído
 
-RO Survivors © 2026 **Reven4nt (R3v)**. Ragnarok Online e todos os seus sprites, sons e nomes © Gravity.
-
 Este projeto é o código do jogo remontado a partir da versão compilada (a que o site servia), em arquivos legíveis,
 separados por sistema, com nomes de verdade onde foi possível. É a mesma versão do **RO Survivors (Admin)** offline:
 modo dev do autor ligado, painel Admin, servidor local embutido (Joalheiro, Torre sem Fim, Presets e Festival
