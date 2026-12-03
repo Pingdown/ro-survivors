@@ -1,0 +1,13 @@
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 3037 ms
+Starting: Intent { cmp=br.lagnarok.rosurvivors/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: br.lagnarok.rosurvivors/.MainActivity
+TotalTime: 2465
+WaitTime: 2475
+Complete
+    topResumedActivity=ActivityRecord{fa7429 u0 br.lagnarok.rosurvivors/.MainActivity t8}
