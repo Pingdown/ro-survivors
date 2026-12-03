@@ -60,7 +60,11 @@ if sys.argv[1] == '--teste':
 else:
     www = pathlib.Path(sys.argv[1])
     for f in www.rglob('*.css'):
-        s = f.read_text(encoding='utf-8')
+        try:
+            s = f.read_text(encoding='utf-8')
+        except UnicodeDecodeError:
+            print('ignorado (nao e texto):', f.relative_to(www))
+            continue
         n = css(s)
         if n != s:
             f.write_text(n, encoding='utf-8')

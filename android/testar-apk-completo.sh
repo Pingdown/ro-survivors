@@ -5,7 +5,14 @@ set -x
 cd "$(dirname "$0")/.."
 OUT=resultado; T=obj-completo
 mkdir -p $OUT $T/jogo
-while read -r tam caminho; do mkdir -p "$T/jogo/$(dirname "$caminho")"; head -c "$tam" /dev/urandom > "$T/jogo/$caminho"; done < android/teste/arquivos.txt
+# texto (js, css, json, html) com conteudo aleatorio em ASCII; o resto com bytes aleatorios
+while read -r tam caminho; do
+  mkdir -p "$T/jogo/$(dirname "$caminho")"
+  case "$caminho" in
+    *.js|*.css|*.json|*.html|*.txt) head -c "$tam" /dev/urandom | base64 -w0 | head -c "$tam" > "$T/jogo/$caminho" ;;
+    *) head -c "$tam" /dev/urandom > "$T/jogo/$caminho" ;;
+  esac
+done < android/teste/arquivos.txt
 cp index.html $T/jogo/index.html
 keytool -genkeypair -keystore $T/teste.jks -alias teste -keyalg RSA -keysize 3072 -validity 30 \
   -storepass teste123 -keypass teste123 -dname "CN=teste" 2>/dev/null
