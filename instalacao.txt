@@ -1,0 +1,80 @@
+14
+Filesystem       1K-blocks   Used Available Use% Mounted on
+/dev/block/dm-40   6082144 927816   5012116  16% /data/user/0
+Serving...
+Performing Incremental Install
+Success
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+ess
+Install command complete in 785 ms
+codigo=0
+Starting: Intent { cmp=br.lagnarok.rosurvivors/.MainActivity }
+All files should be loaded. Notifying the device.
+Status: ok
+LaunchState: COLD
+Activity: br.lagnarok.rosurvivors/.MainActivity
+TotalTime: 2824
+WaitTime: 2851
+Complete
+    topResumedActivity=ActivityRecord{9433bc3 u0 br.lagnarok.rosurvivors/.MainActivity t8}
+  ResumedActivity: ActivityRecord{9433bc3 u0 br.lagnarok.rosurvivors/.MainActivity t8}

@@ -1,0 +1,60 @@
+12-03 13:04:42.525   530  2364 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.526   530  2364 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.526   530  2364 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.526   530  2364 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.527   530  2364 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.527   530  2364 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.527   530  2419 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.527   530  2419 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.536   530   993 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.536   530   993 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.536   530   993 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.536   530   993 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.536   530   993 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.537   530   993 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.538   530   993 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.538   530   993 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.548   530   993 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.548   530   993 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.796   530   920 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.796   530   920 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.798   530   920 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.798   530   920 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.799   530   920 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.799   530   920 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.803   530   604 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.803   530   604 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:42.805   530  2529 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:42.805   530  2529 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:43.735   530  2529 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:43.735   530  2529 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:43.746   530   544 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:43.746   530   544 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:51.759  5116  6288 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-03 13:04:51.759  5116  6288 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-03 13:04:51.759  5116  6288 W PeoplePU: 	at com.android.server.pm.IPackageManagerBase.getComponentEnabledSetting(IPackageManagerBase.java:388)
+12-03 13:04:51.759  5116  6288 W PeoplePU: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:3012)
+12-03 13:04:51.759  5116  6288 W PeoplePU: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6334)
+12-03 13:04:51.760  5116  6288 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-03 13:04:51.760  5116  6288 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-03 13:04:51.760  5116  6288 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-03 13:04:51.760  5116  6288 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-03 13:04:53.862   530  2364 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:53.862   530  2364 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:53.868   530  2364 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:53.868   530  2364 D PackageManager: Clear ephemeral installer activity
+12-03 13:05:03.914   530  2573 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:05:03.914   530  2573 D PackageManager: Clear ephemeral installer activity
+12-03 13:05:03.937   530  2573 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:05:03.937   530  2573 D PackageManager: Clear ephemeral installer activity
+12-03 13:05:13.828   530   572 I incfs-dataloaderconnector: DataLoader::create params: 2|android|com.android.server.pm.PackageManagerShellCommandDataLoader|shellCommandId=1812881566
+12-03 13:05:13.828   530   572 E PackageManagerShellCommandDataLoader-jni: onPrepareImage: start.
+12-03 13:05:13.829   530   572 E PackageManagerShellCommandDataLoader-jni: onPrepareImage: done, proceeding to streaming.
+12-03 13:05:13.829   530   572 I PackageManagerShellCommandDataLoader-jni: Started streaming...
+12-03 13:05:14.003   530   583 I PackageManager: Integrity check passed for file:///data/app/vmdl36857216.tmp
+12-03 13:05:14.236   530   583 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:05:14.236   530   583 D PackageManager: Clear ephemeral installer activity
+12-03 13:05:14.297   530   583 I Watchdog: Pausing HandlerChecker: PackageManager for reason: native_lib_extract. Pause count: 1
+12-03 13:05:14.297   530   583 I Watchdog: Resuming HandlerChecker: PackageManager for reason: native_lib_extract. Pause count: 0
+12-03 13:05:14.335   530   583 D PackageInstallerSession: Marking session 36857216 as applied
+12-03 13:05:17.143   530  6550 I PackageManagerShellCommandDataLoader-jni: Stop command received. Sending exit command (remaining bytes: 0).
