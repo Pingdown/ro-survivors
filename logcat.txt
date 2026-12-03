@@ -1,0 +1,60 @@
+12-03 13:02:05.394  2423  2471 W PackageManager: Not granting permission android.permission.WRITE_CONTACTS to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.394  2423  2471 W PackageManager: Not granting permission android.permission.ACCESS_COARSE_LOCATION to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.WRITE_EXTERNAL_STORAGE to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.SEND_SMS to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.RECEIVE_SMS to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.RECEIVE_MMS to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.READ_SMS to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.READ_PHONE_STATE to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.RECORD_AUDIO to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.CAMERA to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Not granting permission android.permission.READ_EXTERNAL_STORAGE to package com.example.android.apis because it was previously installed without
+12-03 13:02:05.395  2423  2471 W PackageManager: Unknown permission com.google.android.gallery3d.permission.PICASA_STORE in package com.google.android.apps.photos
+12-03 13:02:05.402  2423  2471 W PackageManager: Not granting permission android.permission.WRITE_MEDIA_STORAGE to package com.google.android.apps.photos (protectionLevel=18 flags=0x38d8be45)
+12-03 13:02:05.402  2423  2471 W PackageManager: Not granting permission android.permission.CONTROL_KEYGUARD to package com.google.android.gsf.login (protectionLevel=2 flags=0x30c8be45)
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.vending.billing.BILLING_ACCOUNT_SERVICE in package com.google.android.gsf.login
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.vending.billing.ADD_CREDIT_CARD in package com.google.android.gsf.login
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.vending.billing.IBillingAccountService.BIND2 in package com.google.android.gsf.login
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.vending.TOS_ACKED in package com.google.android.gsf.login
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.chrome.TOS_ACKED in package com.google.android.gsf.login
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.launcher.permission.READ_SETTINGS in package com.android.settings
+12-03 13:02:05.402  2423  2471 W PackageManager: Unknown permission com.android.launcher.permission.WRITE_SETTINGS in package com.android.settings
+12-03 13:02:05.403  2423  2471 W PackageManager: Unknown permission com.android.smspush.WAPPUSH_MANAGER_BIND in package com.android.phone
+12-03 13:02:05.403  2423  2471 W PackageManager: Unknown permission com.android.email.permission.READ_ATTACHMENT in package com.android.exchange
+12-03 13:02:05.403  2423  2471 W PackageManager: Unknown permission com.android.email.permission.ACCESS_PROVIDER in package com.android.exchange
+12-03 13:02:05.403  2423  2471 W PackageManager: Unknown permission android.permission.REQUEST_DELETE_PACKAGES in package com.google.android.play.games
+12-03 13:02:05.403  2423  2471 W PackageManager: Unknown permission com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE in package com.google.android.play.games
+12-03 13:02:05.403  2423  2471 W PackageManager: Not granting permission android.permission.BIND_APPWIDGET to package com.android.widgetpreview (protectionLevel=18 flags=0x1808be44)
+12-03 13:02:09.591  2423  2423 I PackageManager: Replacing preferred activity com.android.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-03 13:02:09.592  2423  2423 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Scheme: "sms"
+12-03 13:02:09.592  2423  2423 I PackageManager:   AutoVerify=false
+12-03 13:02:09.592  2423  2423 I PackageManager: Replacing preferred activity com.android.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-03 13:02:09.592  2423  2423 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Scheme: "smsto"
+12-03 13:02:09.592  2423  2423 I PackageManager:   AutoVerify=false
+12-03 13:02:09.592  2423  2423 I PackageManager: Replacing preferred activity com.android.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-03 13:02:09.592  2423  2423 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Scheme: "mms"
+12-03 13:02:09.592  2423  2423 I PackageManager:   AutoVerify=false
+12-03 13:02:09.592  2423  2423 I PackageManager: Replacing preferred activity com.android.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-03 13:02:09.592  2423  2423 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-03 13:02:09.592  2423  2423 I PackageManager:   Scheme: "mmsto"
+12-03 13:02:09.592  2423  2423 I PackageManager:   AutoVerify=false
+12-03 13:02:09.608  2656  2656 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 13:02:09.646  2645  2645 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-03 13:02:38.312  4020  4068 E Gmail   : android.content.pm.PackageManager$NameNotFoundException: com.google.android.email
+12-03 13:02:38.312  4020  4068 E Gmail   : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:137)
+12-03 13:03:54.266  4423  4423 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-03 13:03:54.267  4423  4423 D AndroidRuntime: CheckJNI is OFF
+12-03 13:03:54.650  4423  4423 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-03 13:03:56.967  2423  2447 I PackageManager.DexOptimizer: Running dexopt (dex2oat) on: /data/app/vmdl2080628452.tmp/base.apk pkg=br.lagnarok.rosurvivors isa=x86_64 vmSafeMode=false debuggable=false oatDir = /data/app/vmdl2080628452.tmp/oat
+12-03 13:03:57.038  4423  4423 I AndroidRuntime: VM exiting with result code 0.
+12-03 13:03:57.401  4489  4489 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-03 13:03:57.402  4489  4489 D AndroidRuntime: CheckJNI is OFF
+12-03 13:03:57.441  4489  4489 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-03 13:03:58.456  4489  4489 D AndroidRuntime: Shutting down VM
