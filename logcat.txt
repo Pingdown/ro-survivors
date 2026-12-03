@@ -1,0 +1,60 @@
+W/PackageManager( 1485): Unknown permission android.permission.ACTIVITY_EMBEDDING in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.finsky.permission.ACCESS_INSTANT_APP_NOTIFICATION_ENFORCEMENT in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.PROVIDE_RESOLVER_RANKER_SERVICE in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.clockwork.settings.SHOW_FACTORY_RESET_CONFIRMATION in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.wearable.READ_SETTINGS in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.READ_MEDIA_AUDIO in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.READ_MEDIA_IMAGES in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.READ_MEDIA_VIDEO in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.INTENT_FILTER_VERIFICATION_AGENT in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.LOCAL_MAC_ADDRESS in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.ACTIVITY_RECOGNITION in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.MANAGE_SUBSCRIPTION_PLANS in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.READ_DEVICE_CONFIG in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.WRITE_DEVICE_CONFIG in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.apps.now.OPT_IN_WIZARD in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.setupwizard.SETUP_COMPAT_SERVICE in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.MANAGE_ROLLBACKS in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.REQUEST_DELETE_PACKAGES in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.android.vending.setup.PLAY_SETUP_SERVICE in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.REGISTER_CALL_PROVIDER in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.NOTIFY_PENDING_SYSTEM_UPDATE in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.launcher.permission.RECEIVE_LAUNCH_BROADCASTS in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission com.google.android.vending.verifier.ACCESS_VERIFIER in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.RESET_PASSWORD in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.LOCK_DEVICE in package com.google.android.gms
+W/PackageManager( 1485): Unknown permission android.permission.CONTROL_KEYGUARD_SECURE_NOTIFICATIONS in package com.google.android.gms
+W/PackageManager( 1485): Not granting permission android.permission.DEVICE_POWER to package com.android.deskclock (protectionLevel=2 flags=0x48be45)
+W/PackageManager( 1485): Unknown permission com.google.android.voicesearch.AUDIO_FILE_ACCESS in package com.google.android.gm
+W/PackageManager( 1485): Unknown permission com.google.android.email.permission.READ_ATTACHMENT in package com.google.android.gm
+W/PackageManager( 1485): Unknown permission com.google.android.email.permission.ACCESS_PROVIDER in package com.google.android.gm
+W/PackageManager( 1485): Not granting permission android.permission.GLOBAL_SEARCH to package com.android.quicksearchbox (protectionLevel=18 flags=0x8be45)
+W/PackageManager( 1485): Unknown permission com.android.smspush.WAPPUSH_MANAGER_BIND in package com.android.phone
+W/PackageManager( 1485): Unknown permission android.permission.INSTALL_DRM in package com.android.mms
+W/PackageManager( 1485): Not granting permission android.permission.ACCESS_DOWNLOAD_MANAGER to package com.android.browser (protectionLevel=18 flags=0x9be45)
+W/PackageManager( 1485): Not granting permission android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS to package com.android.browser (protectionLevel=2 flags=0x9be45)
+W/PackageManager( 1485): Not granting permission android.permission.CONTROL_KEYGUARD to package com.google.android.gsf.login (protectionLevel=2 flags=0x4048be45)
+W/PackageManager( 1485): Unknown permission com.android.vending.billing.BILLING_ACCOUNT_SERVICE in package com.google.android.gsf.login
+W/PackageManager( 1485): Unknown permission com.android.vending.billing.ADD_CREDIT_CARD in package com.google.android.gsf.login
+W/PackageManager( 1485): Unknown permission com.android.vending.billing.IBillingAccountService.BIND2 in package com.google.android.gsf.login
+W/PackageManager( 1485): Unknown permission com.android.vending.TOS_ACKED in package com.google.android.gsf.login
+W/PackageManager( 1485): Unknown permission com.android.chrome.TOS_ACKED in package com.google.android.gsf.login
+I/PackageManager( 1485): Replacing preferred activity com.android.mms/.ui.ComposeMessageActivity for user 0:
+I/PackageManager( 1485): Replacing preferred activity com.android.mms/.ui.ComposeMessageActivity for user 0:
+I/PackageManager( 1485): Replacing preferred activity com.android.mms/.ui.ComposeMessageActivity for user 0:
+I/PackageManager( 1485): Replacing preferred activity com.android.mms/.ui.ComposeMessageActivity for user 0:
+D/AndroidRuntime( 3343): 
+D/AndroidRuntime( 3343): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3343): CheckJNI is ON
+D/AndroidRuntime( 3343): Calling main entry com.android.commands.pm.Pm
+D/PackageManager( 1485): Renaming /data/app/vmdl1314231455.tmp to /data/app/br.lagnarok.rosurvivors-1
+I/PackageManager( 1485): Running dexopt on: /data/app/br.lagnarok.rosurvivors-1/base.apk pkg=br.lagnarok.rosurvivors isa=x86_64 vmSafeMode=false
+D/AndroidRuntime( 3343): Shutting down VM
+D/AndroidRuntime( 3413): 
+D/AndroidRuntime( 3413): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3413): CheckJNI is ON
+D/AndroidRuntime( 3413): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3413): Shutting down VM
