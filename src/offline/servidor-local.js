@@ -188,6 +188,10 @@ function __roPS(ch, sl, dt, nm) {
 function __roEnd(e) {
   if (e !== game || e.state === "over") return;
   if (e.closeAt >= 0) return e.finishLoot();
+  if (e.infinite && e.hordeRound >= 1) {
+    e.hordeEnd = true; // horda infinita: termina como vitoria, com o tempo normal para recolher o saque
+    return;
+  }
   closeSkillPicker();
   hidePanel("skill-tip");
   e.state = "over";

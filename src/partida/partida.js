@@ -425,6 +425,9 @@ const Co = class Co {
     __publicField(this, "grid", new Map());
     __publicField(this, "spawnAcc", 0);
     __publicField(this, "nextBoss", 0);
+    __publicField(this, "hordeRound", 0); // horda infinita: rodadas de chefes ja completas
+    __publicField(this, "hordeOffset", 0); // atraso (s) da agenda de chefes na rodada atual
+    __publicField(this, "hordeEnd", false); // o jogador pediu para encerrar a horda infinita
     __publicField(this, "hostLag", 0);
     __publicField(this, "deathTimer", 0);
     __publicField(this, "closeAt", -1);
@@ -877,6 +880,8 @@ const Co = class Co {
       chestsOpened: this.chestsOpened - n,
       revivesUsed: this.revivesUsed,
       nextBoss: this.nextBoss,
+      hordeRound: this.hordeRound,
+      hordeOffset: this.hordeOffset,
       ...(this.hostLag > 0 ? { hostLag: this.hostLag } : {}),
       mvpUntil: this.mvpUntil,
       nextEliteAt: this.nextEliteAt,
@@ -986,11 +991,13 @@ const Co = class Co {
     this.chestsOpened = e.chestsOpened;
     this.revivesUsed = e.revivesUsed;
     this.nextBoss = e.nextBoss;
+    this.hordeRound = e.hordeRound ?? 0;
+    this.hordeOffset = e.hordeOffset ?? 0;
     this.hostLag = typeof e.hostLag == "number" && Number.isFinite(e.hostLag) ? Math.max(0, e.hostLag) : 0;
     this.mvpUntil = e.mvpUntil ?? -1;
     this.nextEliteAt = e.nextEliteAt;
     this.nextHordeAt = gr(e.time, this.hordeEvery);
-    this.bossArena = !this.script.throne && e.nextBoss >= this.script.bosses.length;
+    this.bossArena = !this.infinite && !this.script.throne && e.nextBoss >= this.script.bosses.length;
     Object.assign(this.charExp, e.charExp);
     this.runLoot = [...e.runLoot];
     this.mobLoot = e.mobLoot ?? e.runLoot.length;
@@ -2145,10 +2152,17 @@ const Co = class Co {
       }
       if (
         this.closeAt < 0 &&
-        !this.rareWait &&
-        this.nextBoss >= this.script.bosses.length &&
-        !this.enemies.some((enemy) => enemy.def.boss && !enemy.dead)
+        (this.infinite
+          ? this.hordeEnd
+          : !this.rareWait &&
+            this.nextBoss >= this.script.bosses.length &&
+            !this.enemies.some((enemy) => enemy.def.boss && !enemy.dead))
       ) {
+        if (this.infinite) {
+          // fim da horda infinita: monstros e chefes somem (sem saque) para dar tempo de recolher o que ja caiu
+          this.clearMobs();
+          for (const enemy of this.enemies) if (enemy.def.boss && !enemy.dead) enemy.setState("dead");
+        }
         this.closeAt = this.lootUntil = this.time + _X;
         audio.music(this.script.bgm);
         this.events.onAnnounce(translate("¡Victoria! Tienes {n} s para recoger el botín", { n: _X }));
@@ -2162,7 +2176,7 @@ const Co = class Co {
           this.events.onGameOver(true);
         }
       } else {
-        if (this.time >= this.timeUp) {
+        if (!this.infinite && this.time >= this.timeUp) {
           this.meteorRain(e);
         }
       }
@@ -2296,6 +2310,17 @@ const Co = class Co {
       : this.mvpUntil >= 0
         ? this.mvpUntil
         : this.script.runLength + this.hostLag;
+  }
+  // Horda infinita (opcao na tela de dificuldade): a fase nao termina. Quando todos os chefes caem, eles voltam
+  // um minuto depois, com mais vida a cada rodada. So solo, e fora de historia, arena, trono e torre.
+  get infinite() {
+    return this.difficulty.horde === 1 && !this.endless && !this.isStory && !this.coop && !this.script.arena && !this.script.throne;
+  }
+  nextRound() {
+    this.hordeRound++;
+    this.nextBoss = 0;
+    this.hordeOffset = this.time - this.hostLag + 60 - (this.script.bosses[0]?.t ?? 0);
+    this.events.onAnnounce(translate("¡Ronda {n}! Los jefes vuelven en 1 minuto, más fuertes.", { n: this.hordeRound + 1 }));
   }
   secsToTimeUp() {
     return this.timeUp - this.time;
@@ -2772,9 +2797,16 @@ const Co = class Co {
   }
   spawn(e) {
     var c, u;
+    if (
+      this.infinite &&
+      !this.hordeEnd &&
+      this.nextBoss >= this.script.bosses.length &&
+      !this.enemies.some((enemy) => enemy.def.boss && !enemy.dead)
+    )
+      this.nextRound();
     const t = this.story ? undefined : this.script.bosses[this.nextBoss],
       s = t && MONSTERS[t.id].boss === "mvp" && this.gate && !this.gate.crossed;
-    if (t && !s && this.time - this.hostLag >= t.t) {
+    if (t && !s && this.time - this.hostLag >= t.t + this.hordeOffset) {
       const h = t,
         m = MONSTERS[h.id],
         boss = m.group ? this.bosses.find((boss2) => boss2.def.group === m.group && !boss2.dead) : undefined;
@@ -2797,6 +2829,7 @@ const Co = class Co {
       if (p && b) {
         p.maxHp = p.hp = Math.max(1, Math.round((p.maxHp * b) / MONSTERS[h.id].hp));
       }
+      if (p && this.hordeRound) p.maxHp = p.hp = Math.round(p.maxHp * (1 + 0.5 * this.hordeRound));
       if (p) {
         this.nextBoss++;
       }
@@ -2805,7 +2838,8 @@ const Co = class Co {
         this.events.onBosses(this.bosses);
         if (
           this.script.bosses.length - this.nextBoss - (this.rareId && h.id !== this.rareId ? 1 : 0) <= 0 &&
-          !this.script.throne
+          !this.script.throne &&
+          !this.infinite
         ) {
           this.clearMobs();
           this.mvpUntil = h.id === this.rareId || arena ? fr : this.time + xX;
@@ -2845,7 +2879,7 @@ const Co = class Co {
     if (
       (this.time >= this.nextHordeAt &&
         ((this.nextHordeAt += this.hordeEvery),
-        this.time - this.hostLag < this.script.runLength &&
+        (this.infinite || this.time - this.hostLag < this.script.runLength) &&
           !this.bossArena &&
           !this.isStory &&
           !this.script.arena &&

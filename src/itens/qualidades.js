@@ -58,7 +58,7 @@ function $P(t, e, a) {
   t[ul] = kU[e < 2 ? (e > 0 ? e : 0) : 2] * s * s;
 }
 function RJ(t, e, a, o, s = false, n = 0, r = false) {
-  if (r) return nu;
+  // mesma correcao de Jb: sem Relic garantido no tier 3
   const i = Math.max(0, Math.min(CU, o)),
     l = i / (1 + i),
     d = [];
@@ -131,7 +131,8 @@ function RU(t, e, a, o) {
   return s;
 }
 function Jb(t = 0, e = false, a = 0, o = false) {
-  if (o) return QUALITIES.length - 1;
+  // o 1.0 "The Last Ride" devolvia Relic sempre que o = true (toda peca de tier 3). Volta a chance normal:
+  // Relic so com os quatro checks de tier 3, ~1% (KP abaixo).
   const s = RU(t, e, a, o);
   let n = nextRandom() * s.reduce((r, i) => r + i, 0);
   for (let r = 0; r < s.length; r++) if (((n -= s[r]), n < 0)) return r;

@@ -101,6 +101,9 @@ function Sn(a, e = false) {
   if (t.easy !== undefined) {
     t.easy = t.easy === 1 ? 1 : 0;
   }
+  if (t.horde !== undefined) {
+    t.horde = t.horde === 1 ? 1 : 0;
+  }
   if (t.pace !== undefined) {
     t.pace = e && hh.includes(Number(t.pace)) ? Number(t.pace) : 1;
   }

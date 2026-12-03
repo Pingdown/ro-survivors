@@ -1494,9 +1494,21 @@ function Hg(a, e, t) {
     C = n
       ? ""
       : `${$}<div class="diff-reward">${translate("Botín")} <b data-out="drop">×${formatDecimal(Dr(o), 2)}</b></div>`;
+  // horda infinita: so solo e fora de temporada (historia e arena nem abrem esta tela)
+  const hordaOk = !t && !n && !((D = STAGE_SCRIPTS[e]) != null && D.throne);
+  o.horde = hordaOk && o.horde === 1 ? 1 : 0;
+  const hordaNota = () =>
+      translate(
+        o.horde
+          ? "La fase no termina: las oleadas siguen y los jefes vuelven más fuertes en cada ronda. Acaba cuando caes o con el botón de acabar partida (después de la primera ronda cuenta como victoria)."
+          : "La fase termina con el MVP, como siempre.",
+      ),
+    hordaHtml = hordaOk
+      ? `<div class="diff-bank"><span>${translate("Horda infinita")}</span><div class="seg">${[0, 1].map((B) => `<button type="button" class="ro-btn small${o.horde === B ? " active" : ""}" data-horde="${B}">${B ? translate("Sí") : translate("No")}</button>`).join("")}</div></div><small class="diff-note" data-out="horde">${hordaNota()}</small>`
+      : "";
   npcDialog(
     translate(n ? "Subidas" : "Dificultad"),
-    `<div class="diff">${y}<div class="diff-sliders">${r}</div>${c}${h}${C}</div>`,
+    `<div class="diff">${y}<div class="diff-sliders">${r}</div>${c}${h}${hordaHtml}${C}</div>`,
     [
       { label: translate("Cancelar") },
       {
@@ -1592,6 +1604,13 @@ function Hg(a, e, t) {
       for (const U of document.querySelectorAll("#npc-text .diff [data-bank]"))
         U.classList.toggle("active", U === B);
       document.querySelector('#npc-text [data-out="bank"]').textContent = u();
+    };
+  for (const B of document.querySelectorAll("#npc-text .diff [data-horde]"))
+    B.onclick = () => {
+      o.horde = B.dataset.horde === "1" ? 1 : 0;
+      for (const U of document.querySelectorAll("#npc-text .diff [data-horde]"))
+        U.classList.toggle("active", U === B);
+      document.querySelector('#npc-text [data-out="horde"]').textContent = hordaNota();
     };
   for (const B of document.querySelectorAll("#npc-text .diff input"))
     if (B.dataset.t3 === undefined) {
