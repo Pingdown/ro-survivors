@@ -1,0 +1,60 @@
+12-03 13:03:30.173  1904  4922 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:30.173  1904  4922 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:31.984  1904  3123 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:31.984  1904  3123 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:32.309  1904  4771 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:32.309  1904  4771 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:32.322  1904  4771 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:32.322  1904  4771 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:32.323  1904  4771 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:32.323  1904  4771 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:33.190  1904  2928 W system_server: Long monitor contention with owner PackageManager (1943) at int com.android.server.am.ActivityManagerService.broadcastIntent(android.app.IApplicationThread, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int)(ActivityManagerService.java:15557) waiters=1 in boolean com.android.server.am.ActivityManagerService.refContentProvider(android.os.IBinder, int, int) for 143ms
+12-03 13:03:33.606  1904  3450 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:33.606  1904  3450 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:33.607  1904  3450 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:33.607  1904  3450 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:33.608  1904  5055 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:33.608  1904  5055 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:33.609  1904  2910 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:33.609  1904  2910 D PackageManager: Clear ephemeral installer activity
+12-03 13:03:33.611  1904  2910 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:03:33.611  1904  2910 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:17.566  1904  2199 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:17.566  1904  2199 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:17.582  1904  3450 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:17.582  1904  3450 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_DOCUMENTS from package com.google.android.youtube (protectionLevel=262146 flags=0x30dbbe45)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH.cl from package com.android.providers.calendar (protectionLevel=2 flags=0x30883e45)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.WRITE_SECURE_SETTINGS from package com.google.android.apps.enterprise.dmagent (protectionLevel=50 flags=0x30883e05)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_INTERNAL from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_USB from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.CHANGE_COMPONENT_ENABLED_STATE from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_CA_CERTIFICATES from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-03 13:04:51.826  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_USERS from package com.google.android.apps.enterprise.dmagent (protectionLevel=18 flags=0x30883e05)
+12-03 13:04:51.827  1904  1943 I PackageManager: Un-granting permission com.google.android.setupwizard.READ_DEVICE_ORIGIN from package com.google.android.apps.messaging (protectionLevel=18 flags=0x38cbbe45)
+12-03 13:04:51.827  1904  1943 I PackageManager: Un-granting permission android.permission.BIND_WALLPAPER from package com.android.camera2 (protectionLevel=18 flags=0x20d8bc45)
+12-03 13:04:51.827  1904  1943 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.gm (protectionLevel=66 flags=0x38cbbe45)
+12-03 13:04:51.827  1904  1943 I PackageManager: Un-granting permission android.permission.BIND_JOB_SERVICE from package com.google.android.music (protectionLevel=2 flags=0x38cbbe65)
+12-03 13:04:51.827  1904  1943 I PackageManager: Un-granting permission android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS from package com.google.android.captiveportallogin (protectionLevel=18 flags=0x38c8be45)
+12-03 13:04:51.827  1904  1943 I PackageManager: Un-granting permission android.permission.NETWORK_BYPASS_PRIVATE_DNS from package com.google.android.captiveportallogin (protectionLevel=2 flags=0x38c8be45)
+12-03 13:04:51.828  1904  1943 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.google.android.apps.docs (protectionLevel=66 flags=0x38cbbe45)
+12-03 13:04:51.828  1904  1943 I PackageManager: Un-granting permission android.permission.INTERACT_ACROSS_USERS from package com.google.android.syncadapters.contacts (protectionLevel=50 flags=0x20883e45)
+12-03 13:04:51.828  1904  1943 I PackageManager: Un-granting permission android.permission.REQUEST_INSTALL_PACKAGES from package com.android.chrome (protectionLevel=66 flags=0xa0cbbe45)
+12-03 13:04:51.828  1904  1943 I PackageManager: Un-granting permission com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS from package com.android.chrome (protectionLevel=2 flags=0xa0cbbe45)
+12-03 13:04:51.828  1904  1943 I PackageManager: Un-granting permission android.permission.CAPTURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-03 13:04:51.829  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_DEVICE_ADMINS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-03 13:04:51.829  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_ACTIVITY_STACKS from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-03 13:04:51.829  1904  1943 I PackageManager: Un-granting permission android.permission.CAPTURE_SECURE_VIDEO_OUTPUT from package com.google.android.gms (protectionLevel=2 flags=0xb0cabe45)
+12-03 13:04:51.829  1904  1943 I PackageManager: Un-granting permission android.permission.MANAGE_ROLLBACKS from package com.google.android.gms (protectionLevel=514 flags=0xb0cabe45)
+12-03 13:04:51.830  1904  1943 I PackageManager: Un-granting permission com.google.android.googleapps.permission.GOOGLE_AUTH from package com.google.android.videos (protectionLevel=2 flags=0x30dbbe45)
+12-03 13:04:51.830  1904  1943 I PackageManager: Un-granting permission android.permission.WRITE_MEDIA_STORAGE from package com.google.android.apps.photos (protectionLevel=18 flags=0x38d9be45)
+12-03 13:04:51.846  1904  1943 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-03 13:04:51.846  1904  1943 D PackageManager: Clear ephemeral installer activity
+12-03 13:04:51.861  1904  1943 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/br.lagnarok.rosurvivors-WhmvF5FxyYgIqQoB-iCReA==/base.apk pkg=br.lagnarok.rosurvivors isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/br.lagnarok.rosurvivors-WhmvF5FxyYgIqQoB-iCReA==/oat classLoaderContext=PCL[]
+12-03 13:04:52.239  2082  2129 E BackupHelper: 	at com.android.packageinstaller.permission.service.BackupHelper.restoreDelayedState(BackupHelper.java:338)
+12-03 13:04:52.239  2082  2129 E BackupHelper: 	at com.android.packageinstaller.permission.service.PermissionControllerServiceImpl.onRestoreDelayedRuntimePermissionsBackup(PermissionControllerServiceImpl.java:358)
+12-03 13:04:52.239  2082  2129 E BackupHelper: 	at com.android.packageinstaller.permission.service.PermissionControllerServiceImpl.lambda$onRestoreDelayedRuntimePermissionsBackup$3$PermissionControllerServiceImpl(PermissionControllerServiceImpl.java:352)
+12-03 13:04:52.239  2082  2129 E BackupHelper: 	at com.android.packageinstaller.permission.service.-$$Lambda$PermissionControllerServiceImpl$wHAhob5PsX8wKMTaFp8IJWkb1LE.run(Unknown Source:8)
+12-03 13:04:52.280  1904  3451 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:br.lagnarok.rosurvivors flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-03 13:04:52.316  1904  1931 I ActivityManager: Start proc 6446:com.google.android.packageinstaller/u0a73 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}
